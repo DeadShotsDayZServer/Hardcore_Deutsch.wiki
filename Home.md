@@ -1,1 +1,5 @@
-Welcome to the Hardcore_Deutsch wiki!
+# Hardcore PvPvE Server
+## Hardcore
+### Kleinste 
+
+***
